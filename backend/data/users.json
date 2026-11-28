@@ -1,0 +1,38 @@
+[
+  {
+    "user_id": "1474aa76-3717-445f-a291-4ca643765575",
+    "full_name": "Quản trị viên ZillaGaming",
+    "email": "admin@zillagaming.vn",
+    "password_hash": "$2a$12$nlBnu0LgU/fbyJpki0mKf.k6VisKlpsPxCjHzbsBkbVtJa0Bwv0LO",
+    "role": "admin",
+    "avatar_url": null,
+    "created_at": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "user_id": "0c12e087-3223-411e-a13c-9d052506120e",
+    "full_name": "Nhân viên Hỗ trợ",
+    "email": "agent@zillagaming.vn",
+    "password_hash": "$2a$12$ZVQgWgV4LhA4RzLsW9skjeL3LcDogYB.MGKbjhZUTN2APZK/NdpN6",
+    "role": "agent",
+    "avatar_url": null,
+    "created_at": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "user_id": "4b428c49-cb0b-4ad3-8a34-aefde21f101c",
+    "full_name": "Khách hàng ZillaGaming",
+    "email": "customer@zillagaming.vn",
+    "password_hash": "$2a$12$0dkjmEipiIB30MLmW4a/j.A11VYGhphdnlVh7Qy7dJGsu2tWeORdC",
+    "role": "customer",
+    "avatar_url": null,
+    "created_at": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "user_id": "bdb533d0-5622-4c84-be77-6a9370559dbb",
+    "full_name": "Kaiser VN",
+    "email": "kaiservn2007@gmail.com",
+    "password_hash": "$2a$12$28C7aJdML/lLMvQwKWY6m.l9hUxyKG7FRlvCmXf9tszgvbXOF2d5.",
+    "role": "customer",
+    "avatar_url": "🎮",
+    "created_at": "2026-11-05T04:45:58.712Z"
+  }
+]

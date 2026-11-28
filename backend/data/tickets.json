@@ -1,0 +1,38 @@
+[
+  {
+    "ticket_id": "2d77994c-04ea-4d05-921b-5b2f8bc42a42",
+    "title": "Chuột bị mất kết nối USB",
+    "description": "Đầu USB khi cắm vào laptop thì lại có lúc báo mất kết nối hoặc đầu USB bị lỗi, tuy nhiên khi tháo ra cắm lại một số lần thì nó vẫn hoạt động được nhưng lại dễ bị lỗi lần nữa\n\n[ZILLA_TICKET_METADATA]\n{\"product\":\"Chuột Logitech G Pro X Superlight\",\"product_details\":{\"sku\":\"ZG-LOGIGPX\",\"name\":\"Chuột Logitech G Pro X Superlight\",\"price\":\"2.850.000₫\",\"warranty\":\"24 tháng\"},\"attachments\":[{\"name\":\"1068873576_chuot_gaming_logitech_g_pro_x_superlight.jpg\",\"type\":\"image/jpeg\",\"size\":45975}],\"userPriority\":\"normal\"}",
+    "status": "open",
+    "priority": "normal",
+    "creator_id": "bdb533d0-5622-4c84-be77-6a9370559dbb",
+    "assignee_id": null,
+    "category_id": "b8b650fb-0f14-4c11-b427-770420afcd48",
+    "created_at": "2026-11-05T13:18:47.603Z",
+    "updated_at": "2026-11-05T13:18:47.603Z"
+  },
+  {
+    "ticket_id": "61a52c45-679a-434b-8248-9111ac646485",
+    "title": "Màn hình bị sọc ngang",
+    "description": "Màn hình cứ liên tục xuất hiện các sọc ngang màu khiến cho việc sử dụng máy làm việc gần như là không thể, không di chuyển được chuột trên màn hình, cứ bị đơ\n\n[ZILLA_TICKET_METADATA]\n{\"product\":\"Màn hình ASUS ROG 27\\\" 240Hz OLED\",\"product_details\":{\"sku\":\"ZG-MON27\",\"name\":\"Màn hình ASUS ROG 27\\\" 240Hz OLED\",\"price\":\"18.500.000₫\",\"warranty\":\"36 tháng\"},\"attachments\":[],\"userPriority\":\"high\"}",
+    "status": "open",
+    "priority": "high",
+    "creator_id": "bdb533d0-5622-4c84-be77-6a9370559dbb",
+    "assignee_id": null,
+    "category_id": "b8b650fb-0f14-4c11-b427-770420afcd48",
+    "created_at": "2026-11-06T13:07:10.585Z",
+    "updated_at": "2026-11-06T13:07:10.585Z"
+  },
+  {
+    "ticket_id": "cccd3f22-b44f-47e1-ae5a-5fce9cb16160",
+    "title": "PC không khởi động được",
+    "description": "Dù tôi có nhấn nút nguồn hay rút cắm điện lại thì nó vẫn không mở lên được, màn hình vẫn đen dù cho màn hình tôi vẫn tắt mở bình thường, bán phím không hiện đèn lên\n\n[ZILLA_TICKET_METADATA]\n{\"product\":\"PC Gaming Ryzen 7 RTX 5060\",\"product_details\":{\"sku\":\"ZG-PC5060\",\"name\":\"PC Gaming Ryzen 7 RTX 5060\",\"price\":\"85.000.000₫\",\"warranty\":\"36 tháng\"},\"attachments\":[],\"userPriority\":\"high\"}",
+    "status": "open",
+    "priority": "high",
+    "creator_id": "bdb533d0-5622-4c84-be77-6a9370559dbb",
+    "assignee_id": null,
+    "category_id": "68e517fe-5ad9-4155-8bbc-61904cef3823",
+    "created_at": "2026-11-22T12:38:32.610Z",
+    "updated_at": "2026-11-22T12:38:32.610Z"
+  }
+]
